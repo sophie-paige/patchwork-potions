@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <title>Patchwork Potions</title>
+  <link rel="stylesheet" type="text/css" href="css/style.css">
+</head>
+
+<body>
+  <div class="header">
+    <h1>Patchwork Potions!</h1>
+  </div>
+  <div class="main">
+    <div class="column info" hidden="hidden">
+      <p class="summary">Selected cell:<br><span id="selected"></span></p>
+      <p class="summary">Secondary theme:<br><span id="secondary"></span></p>
+      <p class="summary">Closest empty cells:<br><span id="empties"></span></p>
+
+    </div>
+    <div class="column game-area">
+      <div class="board-container">
+        <svg class="board" id="board-container-svg" height="100%" width="100%" viewBox="0 0 7 7"
+          xmlns="http://www.w3.org/2000/svg">
+          <svg class="board" id="board" height="100%" width="100%" viewBox="0.5 0.5 7 7" xmlns="http://www.w3.org/2000/svg">
+            <rect id="board-bg" width="100%" height="100%" fill="wheat"></rect>
+            <text x="1.5" y="0.9" textlength="5">123456</text>
+            <text x="0.9" y="6.5" textlength="5" transform="rotate(-90,0.9,6.5)">654321</text>
+            <defs id="filterDefs">
+              <filter id="roughpaper-highlight" x=0 y=0>
+                <feTurbulence type="fractalNoise" baseFrequency=0.03 result="noise" numOctaves=5></feTurbulence>
+                <feDiffuseLighting in="noise" surfaceScale=2 lighting-color="yellow">
+                  <feDistantLight azimuth=45 elevation=35></feDistantLight>
+                </feDiffuseLighting>
+              </filter>
+            </defs>
+          </svg>
+          <svg id="glyphBoard" height="100%" width="100%" viewBox="0 0 7 7" x="0" y="0" xmlns="http://www.w3.org/2000/svg">
+          <!-- <rect id="glyph-bg" width="100%" height="100%" fill="blue"></rect> -->
+          </svg>
+          
+        </svg>
+      </div>
+      <div id="results-container-old">
+        <div id="result-area"></div>
+        <div id="prompt-area"></div>
+        <div id="new-choice-area">
+          <div id="color-select-area"></div>
+        </div>
+      </div>
+      <div id="results-container">
+        <div id="selected-theme-columns">
+          <div id="main-theme"></div>
+          <div id="secondary-theme"></div>
+          <div id="reroll-controls"></div>
+        </div>
+        <div id="prompt-container"></div>
+        <div id="secondary-choice-container"></div>
+        <div id="new-color-container">
+          <button type="button" id="promptDone" hidden="hidden">Add to grid</button>
+          <div id="three-color-container"></div>
+          <div id="any-choices">
+            
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="column controls">
+      <p><button type="button" id="reset">Reset</button></p>
+      <p><button type="button" id="randomize">Randomize</button></p>
+      <p><button type="button" id="roll">Roll dice</button></p>
+      <div class="dice-display">
+        <p>Dice roll: <br />
+          <span class="dice" id="dice1">?</span>
+          <span class="dice" id="dice2">?</span>
+          <button id="swap">Swap</button>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  </div>
+  <script type="module" src="script.js"></script>
+</body>
+
+</html>

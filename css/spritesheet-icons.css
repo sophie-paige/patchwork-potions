@@ -1,0 +1,33 @@
+.icon {
+    background-image: url(../images/spritesheet-icons.png);
+    background-repeat: no-repeat;
+    display: block;
+    background-size: cover;
+    transform: scale(calc(80/256));
+    width: 256px;
+    height: 256px;
+}
+
+.icon-exploration {
+    background-position: 0 0;
+}
+
+.icon-familiar{
+    background-position: -256px 0;
+}
+
+.icon-hearth {
+    background-position: 0 -256px;
+}
+
+.icon-old-witch {
+    background-position: -256px -256px;
+}
+
+.icon-relationships {
+    background-position: -512px 0;
+}
+
+.icon-witchery {
+    background-position: -512px -256px;
+}

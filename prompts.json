@@ -1,0 +1,402 @@
+{
+  "witchery": {
+    "witchery": {
+      "text": "Someone comes to you in need of major assistance. Helping them will incur significant cost to you through resources, time, or personal well-being. Do you offer aid?",
+      "add": [
+        "witchery",
+        "relationships",
+        "hearth"
+      ]
+    },
+    "hearth": {
+      "text": "Tend to your garden. What have you planted there intentionally and what springs up on its own? Is anything ready to harvest?",
+      "add": [
+        "hearth",
+        "witchery",
+        "old-witch"
+      ]
+    },
+    "relationships": {
+      "text": "A previous customer returns to you claiming that your magical treatment has resulted in complications. Are they correct or is something else wrong?",
+      "add": [
+        "relationships",
+        "relationships",
+        "witchery"
+      ]
+    },
+    "exploration": {
+      "text": "You receive a message requesting assistance from someone located outside of town. Why can't they come to you? Do you respond?",
+      "add": [
+        "exploration",
+        "witchery",
+        "relationships"
+      ]
+    },
+    "old-witch": {
+      "text": "One of the old witch's former colleagues has mailed a letter or parcel intended for the previous occupant of your cottage. What's inside?",
+      "add": [
+        "old-witch",
+        "hearth",
+        "familiar"
+      ]
+    },
+    "familiar": {
+      "text": "Your familiar interrupts you as you prepare a potion. Is your work salvageable? Is your familiar in trouble?",
+      "add": [
+        "familiar",
+        "familiar",
+        "hearth"
+      ]
+    }
+  },
+  "hearth": {
+    "witchery": {
+      "text": "Some of your equipment needs to be repaired or replaced. How will this impact your work until you find time to fix it?",
+      "add": [
+        "witchery",
+        "relationships",
+        "familiar"
+      ]
+    },
+    "hearth": {
+      "text": "Work on a renovation or project that will make a lasting impression. When another witch inherits this cottage many years from now, what personal touches will you leave behind?",
+      "add": [
+        "hearth",
+        "old-witch",
+        "familiar"
+      ]
+    },
+    "relationships": {
+      "text": "Someone gifts you a decoration for your home as thanks for the services you provided them. Where do you display it?",
+      "add": [
+        "relationships",
+        "witchery",
+        "hearth"
+      ]
+    },
+    "exploration": {
+      "text": "A wild beast has followed you home from a foraging expedition. What does it want? Do you allow it to take residence in the cottage or garden, or do you chase it away?",
+      "add": [
+        "exploration",
+        "familiar",
+        "relationships"
+      ]
+    },
+    "old-witch": {
+      "text": "Something unexpected sprouts in the corner of your garden, clearly planted there long ago by the old witch. Does it serve a purpose or is it merely ornamental?",
+      "add": [
+        "old-witch",
+        "witchery",
+        "exploration"
+      ]
+    },
+    "familiar": {
+      "text": "Your familiar's quarters are in need of some cleaning, renovation, upgrading, or other improvement. What do you do?",
+      "add": [
+        "familiar",
+        "relationships",
+        "witchery"
+      ]
+    }
+  },
+  "relationships": {
+    "witchery": {
+      "text": "Someone is spreading rumors about your services and the patients you've treated. Is there any truth behind them?",
+      "add": [
+        "witchery",
+        "exploration",
+        "old-witch"
+      ]
+    },
+    "hearth": {
+      "text": "Someone appears at your home uninvited for non-business purposes. Do you invite them in or try to get rid of them?",
+      "add": [
+        "hearth",
+        "witchery",
+        "familiar"
+      ]
+    },
+    "relationships": {
+      "text": "Deepen an existing relationship by spending time with someone in their home or another meaningful place. Why is this person important to you?",
+      "add": [
+        "relationships",
+        "exploration",
+        "hearth"
+      ]
+    },
+    "exploration": {
+      "text": "Someone accompanies you on a foraging excursion. Are they a guide, an apprentice, or just along for company? How does their presence change your usual patterns of behavior?",
+      "add": [
+        "exploration",
+        "witchery",
+        "relationships"
+      ]
+    },
+    "old-witch": {
+      "text": "A visitor arrives at your cottage expecting to meet the previous inhabitant. What do they want? Are you able to give them what they need?",
+      "add": [
+        "old-witch",
+        "hearth",
+        "familiar"
+      ]
+    },
+    "familiar": {
+      "text": "Whether through a bumbling accident or calculated matchmaking, your familiar's antics have brought someone new into your life. Who is it? Are you enemies or friends?",
+      "add": [
+        "relationships",
+        "witchery",
+        "exploration"
+      ]
+    }
+  },
+  "exploration": {
+    "witchery": {
+      "text": "In your exploration, you discover a magical energy tied to a specific place. Does this enable you to perform new rituals or discover hidden secrets?",
+      "add": [
+        "witchery",
+        "hearth",
+        "familiar"
+      ]
+    },
+    "hearth": {
+      "text": "You spot something out in the wilds which would make a perfect decoration for your garden. How do you bring it back? What does your familiar think about it?",
+      "add": [
+        "hearth",
+        "old-witch",
+        "familiar"
+      ]
+    },
+    "relationships": {
+      "text": "Someone introduces you to a place that holds a deep, personal meaning to them. What makes it special?",
+      "add": [
+        "relationships",
+        "hearth",
+        "exploration"
+      ]
+    },
+    "exploration": {
+      "text": "As intimately as you think you know a place, there's always more to discover. Explore somewhere familiar from a new perspective. What do you notice that you've never seen before?",
+      "add": [
+        "exploration",
+        "old-witch",
+        "hearth"
+      ]
+    },
+    "old-witch": {
+      "text": "Foraging in the wilds, you discover a trace of the old witch somewhere unexpected. Did they come here often, or just passing through?",
+      "add": [
+        "old-witch",
+        "witchery",
+        "relationships"
+      ]
+    },
+    "familiar": {
+      "text": "Sometimes your familiar leaves home without you, going on extended personal excursions. Do you know where? Do they bring anything back with them?",
+      "add": [
+        "familiar",
+        "hearth",
+        "witchery"
+      ]
+    }
+  },
+  "old-witch": {
+    "witchery": {
+      "text": "The old witch was known for a special technique for preparing a certain remedy or ritual. How do you learn this method?",
+      "add": [
+        "witchery",
+        "familiar",
+        "exploration"
+      ]
+    },
+    "hearth": {
+      "text": "Tucked away in a forgotten corner or drawer, you discover something personal that belonged to the cottage's previous inhabitant. What is it?",
+      "add": [
+        "hearth",
+        "familiar",
+        "relationships"
+      ]
+    },
+    "relationships": {
+      "text": "It seems like the old witch kept notes on nearly everyone in town. Pick one and describe what you find. Is it gossip? Forgotten history? A warning?",
+      "add": [
+        "relationships",
+        "exploration",
+        "witchery"
+      ]
+    },
+    "exploration": {
+      "text": "The old witch's journals speak of a treasure hidden somewhere in the wilds, but the exact location is never mentioned. What sort of cryptic clues or maps did they leave behind instead?",
+      "add": [
+        "exploration",
+        "hearth",
+        "witchery"
+      ]
+    },
+    "old-witch": {
+      "text": "You never met them, but sometimes you dream about the old witch. This morning one of your dreams came true. What was it?",
+      "add": [
+        "old-witch",
+        "hearth",
+        "familiar"
+      ]
+    },
+    "familiar": {
+      "text": "You discover a trace of the old witch's familiar in your cottage. Is it a physical remnant like fur or scales, or something else like a beloved toy? How does your familiar react?",
+      "add": [
+        "familiar",
+        "hearth",
+        "relationships"
+      ]
+    }
+  },
+  "familiar": {
+    "witchery": {
+      "text": "Your familiar sometimes assists you with your tasks. Is their presence today a help or a hindrance?",
+      "add": [
+        "witchery",
+        "hearth",
+        "relationships"
+      ]
+    },
+    "hearth": {
+      "text": "Your familiar breaks something in your cottage that must be repaired. What led to this? How can you keep it from happening again?",
+      "add": [
+        "hearth",
+        "exploration",
+        "old-witch"
+      ]
+    },
+    "relationships": {
+      "text": "You've been spending more time than usual with someone else lately, and your familiar has noticed. How do they react? Are they jealous of your attention?",
+      "add": [
+        "relationships",
+        "hearth",
+        "witchery"
+      ]
+    },
+    "exploration": {
+      "text": "Accompanying you on a foraging excursion, your familiar gets lost. How do you find them again? What adventures did they have without you?",
+      "add": [
+        "exploration",
+        "witchery",
+        "hearth"
+      ]
+    },
+    "old-witch": {
+      "text": "Something catches your familiar's eye from a perspective you wouldn't have seen yourself. It's a clue to the old witch's identity or whereabouts! How does this fit with what you already know?",
+      "add": [
+        "old-witch",
+        "witchery",
+        "exploration"
+      ]
+    },
+    "familiar": {
+      "text": "Your attunement with your familiar is strengthening. Spend a day just connecting. What new things do you learn about each other?",
+      "add": [
+        "familiar",
+        "old-witch",
+        "relationships"
+      ]
+    }
+  },
+  "potential": {
+    "witchery": {
+      "text": "Someone comes to you asking for a minor spell or some other form of assistance. What do they need? Do you ask anything in return?",
+      "add": [
+        "witchery",
+        "relationships",
+        "old-witch"
+      ]
+    },
+    "hearth": {
+      "text": "You dust off something that's been unused or in disrepair since you moved in. What is it and why did you neglect it until now?",
+      "add": [
+        "hearth",
+        "witchery",
+        "old-witch"
+      ]
+    },
+    "relationships": {
+      "text": "Whether doing business around town or foraging in the wilds, you meet someone new for the first time. Who is it? Do you get along?",
+      "add": [
+        "relationships",
+        "exploration",
+        "familiar"
+      ]
+    },
+    "exploration": {
+      "text": "While exploring the area around the village, you come across a hidden spot. What's special about this place? Does anyone else know about it?",
+      "add": [
+        "exploration",
+        "relationships",
+        "familiar"
+      ]
+    },
+    "old-witch": {
+      "text": "Browsing through the old witch's journal, you turn a page you haven't seen before. Does it describe a magical secret, a personal detail, or something else?",
+      "add": [
+        "old-witch",
+        "hearth",
+        "witchery"
+      ]
+    },
+    "familiar": {
+      "text": "Your familiar demonstrates a new talent or personality trait. Did you teach it to them, or did they pick it up somewhere else?",
+      "add": [
+        "familiar",
+        "hearth",
+        "exploration"
+      ]
+    }
+  },
+  "potentialFull": {
+    "witchery": {
+      "text": "Witches tend to focus their attention in particular areas of the craft. Do you have a specialty? What were you known for before you came to this village?",
+      "add": [
+        "witchery",
+        "witchery",
+        "any"
+      ]
+    },
+    "hearth": {
+      "text": "How is the history of your house reflected in its rooms and gardens? What personal touches have previous inhabitants left behind?",
+      "add": [
+        "hearth",
+        "hearth",
+        "any"
+      ]
+    },
+    "relationships": {
+      "text": "There are still many in this village whom you haven't yet met. Who is someone you know only by reputation? Do you want to meet them, or are you avoiding them?",
+      "add": [
+        "relationships",
+        "relationships",
+        "any"
+      ]
+    },
+    "exploration": {
+      "text": "What's a place you haven't explored yet, and what do you know about it?",
+      "add": [
+        "exploration",
+        "exploration",
+        "any"
+      ]
+    },
+    "old-witch": {
+      "text": "What do others tell you about the witch who lived in this cottage before you? Do you believe them?",
+      "add": [
+        "old-witch",
+        "old-witch",
+        "any"
+      ]
+    },
+    "familiar": {
+      "text": "Describe your familiar. How did you meet each other? What's your favorite thing about them?",
+      "add": [
+        "familiar",
+        "familiar",
+        "any"
+      ]
+    }
+  }
+}
