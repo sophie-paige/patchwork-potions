@@ -55,12 +55,19 @@
         </div>
       </div>
       <div id="results-container">
-        <div id="selected-theme-columns">
-          <div id="main-theme"></div>
-          <div id="secondary-theme"></div>
-          <div id="reroll-controls"></div>
+        <div class="theme-bar" id="selected-theme-columns">
+          <div class="theme-column" id="main-theme">Full of Potential</div>
+          <div class="theme-column" id="secondary-theme">Relationships</div>
+          <div class="theme-column dice-display">
+              <span class="dice" id="dice1">?</span>
+              <span class="dice" id="dice2">?</span>
+            </div>
+          <div class="theme-column" id="reroll-controls">
+            <button type="button" id="roll">New roll</button>
+            <button type="button" id="swap">Swap</button>
+          </div>
         </div>
-        <div id="prompt-container"></div>
+        <div id="prompt-container">There are still many in this village whom you haven't yet met. Who is someone you know only by reputation? Do you want to meet them, or are you avoiding them?</div>
         <div id="secondary-choice-container"></div>
         <div id="new-color-container">
           <button type="button" id="promptDone" hidden="hidden">Add to grid</button>
@@ -71,14 +78,7 @@
 
     </div>
     <div class="column controls">
-      <p><button type="button" id="roll">Roll dice</button></p>
-      <div class="dice-display">
-        <p>Dice roll: <br />
-          <span class="dice" id="dice1">?</span>
-          <span class="dice" id="dice2">?</span>
-          <button id="swap">Swap</button>
-        </p>
-      </div>
+      
     </div>
   </div>
 

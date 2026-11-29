@@ -135,7 +135,7 @@ function setAllCellTypes(passedInType) {
     svg.setAttribute("type", type)
   })
   clearHighlights();
-  clearResults();
+  //clearResults();
   drawGridShapes();
 }
 

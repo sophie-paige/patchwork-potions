@@ -93,7 +93,7 @@ h1 {
   background-color: gray;
 }
 
-/* Responsive column layout */
+/* Responsive column layout for main columns */
 
 .column {
   float: left;
@@ -119,6 +119,46 @@ h1 {
     width: 100%;
   }
 }
+
+/* Styling for theme choices as a result of dice roll */
+.theme-column {
+  float: left;
+}
+
+
+.theme-bar:after{
+  content: "";
+  display:table;
+  clear:both;
+}
+
+
+.theme-bar {
+  min-height: 100px;
+}
+
+
+#main-theme {
+  background-color: red;
+  width: 20%;
+}
+
+#secondary-theme {
+  background-color: blue;
+  width: 20%;
+}
+
+.dice-display {
+  background-color: green;
+  width: 20%;
+}
+
+#reroll-controls {
+  background-color: yellow;
+  width: 30%;
+}
+
+
 
 
 .highlighted .bg-paper{
