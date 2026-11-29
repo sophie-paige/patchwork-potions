@@ -98,7 +98,14 @@ h1 {
 .column {
   float: left;
   padding: 5px;
-  width: 50%;
+}
+
+.column.game-area{
+  width: 75%;
+}
+
+.column.controls{
+  width: 25%;
 }
 
 .main:after{
@@ -108,7 +115,7 @@ h1 {
 }
 
 @media (max-width: 600px) {
-  .column {
+  .column.game-area, .column.controls {
     width: 100%;
   }
 }
