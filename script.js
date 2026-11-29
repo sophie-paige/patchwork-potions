@@ -277,7 +277,6 @@ function getThemes(tRow, tCol){
   
   // Set distance attribute of each cell on the board based on distance from target
   // If distance is 1 and cell isn't blank, increment the secondary theme counter
-  console.log(`measuring distance from row ${tRow} col ${tCol}`)
   for (let svg of CELL_LIST){
     const sRow = parseInt(svg.attributes.y.value);
     const sCol = parseInt(svg.attributes.x.value);
@@ -374,9 +373,9 @@ function setPrompt(){
 
 function chooseNewColors(){
   document.getElementById("promptDone").setAttribute("hidden", "hidden");
-  console.log(promptChoices)
+  
   for (let choice of promptChoices){
-    console.log(choice)
+    // Add a button for each new color indicated by the prompt
     const newBtn = document.createElement("button");
       newBtn.textContent = displayName(choice);
       newBtn.setAttribute("type", "button");
@@ -388,35 +387,60 @@ function chooseNewColors(){
 }
 
 function confirmTheme(){
-  if (theme === "any") {
-    addColorToGrid(this.value);
+  if (this.value != "any") {
+    addColorToGrid(this);
   }
   else {
-
+    this.setAttribute("disabled", "disabled");
+    // Add a button for each prompt type
+    for (let iconType = 1; iconType < THEME_NAMES.length; iconType++){
+      const theme = THEME_NAMES[iconType];
+      const newBtn = document.createElement("button");
+      newBtn.textContent = displayName(theme);
+      newBtn.setAttribute("type", "button");
+      newBtn.setAttribute("value", theme);
+      newBtn.addEventListener("click", () => {
+        addColorToGrid(newBtn)});
+      document.getElementById("any-choices").appendChild(newBtn);
+    }
   }
 }
 
-
-
-function addColorToGrid(theme){
+function addColorToGrid(btn){
   // add something to disable all three buttons and then re-enable after click
-  this.disabled = true;
+  btn.setAttribute("disabled","disabled");
   clearHighlights();
   
-
   //find the nearest empty cells
   const nearbyEmpties = [];
   let emptyRadius = 0;
-  while (nearbyEmpties.length = 0 && emptyRadius <= 5){
+  while (nearbyEmpties.length == 0 && emptyRadius <= 5){
     for (let svg of CELL_LIST){
       if(svg.attributes.type.value === THEME_NAMES[0] && svg.attributes.distance.value == emptyRadius) nearbyEmpties.push(svg);
       } 
     emptyRadius++;
     }
+    for (let svg of nearbyEmpties){
+      svg.classList.add("highlighted");
+      svg.addEventListener("click", fillEmptyCell);
+    }
 
-
-
+  function fillEmptyCell(){
+    this.setAttribute("type", btn.value);
+    btn.classList.add("secondary-used");
+    btn.parentNode.removeChild(btn);
+    for (let svg of nearbyEmpties){
+      svg.removeEventListener("click", fillEmptyCell);
+      svg.classList.remove("highlighted");
+    }
+    document.getElementById("any-choices").replaceChildren();
+    drawGridShapes();
+    
+  }
 }
+
+
+
 
 function displayName(theme){
   // Return the capitalized/cleaned up version of the passed-in theme
