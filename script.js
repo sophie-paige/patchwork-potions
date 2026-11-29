@@ -201,11 +201,6 @@ function clearResults(){
 function rollDice() {
   roll1 = getRandom(6);
   roll2 = getRandom(6);
-
-  // original function for displaying results
-  // displayRollResults();
-
-  // new function
   newRoll();
 }
 
@@ -213,11 +208,6 @@ function swapDice(){
   // swap values with destructuring assignment
   // https://www.geeksforgeeks.org/javascript/how-to-swap-two-variables-in-javascript/
   [roll1, roll2] = [roll2, roll1];
-  
-  // original function for displaying results
-  // displayRollResults();
-
-  // new function
   newRoll()
 
 }
@@ -237,7 +227,7 @@ function getRandom(max, min = 1){
 //#endregion
 
 
-//#region Results new
+//#region Results
 /*
 Need to:
 - Roll dice, get two numbers for row/col
