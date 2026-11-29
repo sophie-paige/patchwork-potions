@@ -375,7 +375,7 @@ function chooseNewColors(){
   document.getElementById("promptDone").setAttribute("hidden", "hidden");
   
   for (let choice of promptChoices){
-    
+    // Add a button for each new color indicated by the prompt
     const newBtn = document.createElement("button");
       newBtn.textContent = displayName(choice);
       newBtn.setAttribute("type", "button");
@@ -391,18 +391,26 @@ function confirmTheme(){
     addColorToGrid(this);
   }
   else {
-
+    this.setAttribute("disabled", "disabled");
+    // Add a button for each prompt type
+    for (let iconType = 1; iconType < THEME_NAMES.length; iconType++){
+      const theme = THEME_NAMES[iconType];
+      const newBtn = document.createElement("button");
+      newBtn.textContent = displayName(theme);
+      newBtn.setAttribute("type", "button");
+      newBtn.setAttribute("value", theme);
+      newBtn.addEventListener("click", () => {
+        addColorToGrid(newBtn)});
+      document.getElementById("any-choices").appendChild(newBtn);
+    }
   }
 }
-
-
 
 function addColorToGrid(btn){
   // add something to disable all three buttons and then re-enable after click
   btn.setAttribute("disabled","disabled");
   clearHighlights();
   
-
   //find the nearest empty cells
   const nearbyEmpties = [];
   let emptyRadius = 0;
@@ -412,24 +420,24 @@ function addColorToGrid(btn){
       } 
     emptyRadius++;
     }
-    console.log(nearbyEmpties);
     for (let svg of nearbyEmpties){
       svg.classList.add("highlighted");
       svg.addEventListener("click", fillEmptyCell);
     }
 
-
-function fillEmptyCell(){
-  this.setAttribute("type", btn.value);
-  for (let svg of nearbyEmpties){
-    svg.removeEventListener("click", fillEmptyCell);
-    svg.classList.remove("highlighted");
+  function fillEmptyCell(){
+    this.setAttribute("type", btn.value);
+    btn.classList.add("secondary-used");
+    btn.parentNode.removeChild(btn);
+    for (let svg of nearbyEmpties){
+      svg.removeEventListener("click", fillEmptyCell);
+      svg.classList.remove("highlighted");
+    }
+    document.getElementById("any-choices").replaceChildren();
+    drawGridShapes();
+    
   }
-  drawGridShapes();
 }
-}
-
-
 
 
 
