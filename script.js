@@ -182,12 +182,6 @@ function cellAt(row, col){
 }
 
 function clearResults(){
-  //old method
-  RESULT_AREA.replaceChildren();
-  PROMPT_AREA.replaceChildren();
-  NEW_CELLS_AREA.replaceChildren();
-
-  //new
   document.getElementById("main-theme").replaceChildren();
   document.getElementById("secondary-theme").replaceChildren();
   document.getElementById("reroll-controls").replaceChildren();
@@ -196,7 +190,6 @@ function clearResults(){
   document.getElementById("three-color-container").replaceChildren();
   document.getElementById("any-choices").replaceChildren();
   document.getElementById("promptDone").setAttribute("hidden", "hidden");
-
 }
 
 
