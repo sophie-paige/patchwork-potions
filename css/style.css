@@ -8,13 +8,12 @@ body {
   /* background-color: #12181f; */
   color: white;
   background-color: slategrey;
+  margin-top: 0%;
+  margin-left: 5%;
+  margin-right: 5%;
 }
 
-h1 {
-  text-align: center;
-  font-weight: normal;
-  font-size: 50px;
-}
+
 
 p.summary {
     text-align: center;
@@ -27,10 +26,74 @@ p.summary {
   font-weight: normal;
 }
 
+
+
+/* Top bar elements */
+
+h1 {
+  text-align: center;
+  font-weight: normal;
+  font-size: 50px;
+}
+
 .header {
   background-color: gray;
-  padding: 10px;
+  float: left;
+  width: 80%;
 }
+
+.menu {
+  float: left;
+}
+
+.top-bar:after{
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Menu items */
+
+.menu {
+  width: 10%;
+}
+
+.menu:hover .menu-content{
+  display: block;
+}
+
+.menu-btn {
+  border: none;
+  color: white;
+  background-color: green;
+  width: 100%;
+  text-align: left;
+}
+
+.menu-content {
+  display: none;
+  position: absolute;
+  background-color: lightgray;
+}
+
+.menu ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li button {
+  border: none;
+  width: 100%;
+  text-align: left;
+  background-color: lightgray;
+}
+
+.menu li button:hover{
+  background-color: gray;
+}
+
+/* Responsive column layout */
 
 .column {
   float: left;

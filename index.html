@@ -9,8 +9,19 @@
 </head>
 
 <body>
-  <div class="header">
-    <h1>Patchwork Potions!</h1>
+  
+  <div class="top-bar">
+    <div class="header">Patchwork Potions!</div>
+    <div class="menu">
+      <button class="menu-btn">Menu</button>
+      <div class="menu-content">
+        <ul>
+          <li><button type="button" class="menu-item" id="reset">Reset</button></li>
+          <li><button type="button" id="randomize">Randomize</button></li>
+          <li><button type="button" class="menu-item" id="credits">Credits</button></li>
+        </ul>
+      </div>
+    </div>
   </div>
   <div class="main">
     <div class="column game-area">
@@ -60,8 +71,6 @@
 
     </div>
     <div class="column controls">
-      <p><button type="button" id="reset">Reset</button></p>
-      <p><button type="button" id="randomize">Randomize</button></p>
       <p><button type="button" id="roll">Roll dice</button></p>
       <div class="dice-display">
         <p>Dice roll: <br />
