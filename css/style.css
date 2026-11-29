@@ -1,3 +1,7 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   min-height: 100vh;
   min-width: 100vw;
@@ -31,19 +35,7 @@ p.summary {
 .column {
   float: left;
   padding: 5px;
-}
-
-.column.info {
-  width: 25%;
-  background-color: gray;
-}
-
-.column.game-area{
   width: 50%;
-}
-
-.column.controls{
-  width: 10%;
 }
 
 .main:after{
@@ -51,6 +43,13 @@ p.summary {
   display: table;
   clear: both;
 }
+
+@media (max-width: 600px) {
+  .column {
+    width: 100%;
+  }
+}
+
 
 .highlighted .bg-paper{
   filter: url(#roughpaper-highlight);
